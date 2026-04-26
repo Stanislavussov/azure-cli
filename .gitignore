@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+bin/*.js.map
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+
+# Misc
+*.tgz
+.cache/
+.pnp.*
+
+# Pi agent files
+.pi-lens/
+
+# TypeScript
+*.tsbuildinfo
+
+# OS specific
+.DS_Store
